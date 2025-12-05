@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Project Files by Size</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    body {
+      margin: 2rem auto;
+      padding: 0 1rem;
+      max-width: 960px;
+      line-height: 1.6;
+    }
+    h1 {
+      margin-bottom: 0.25rem;
+    }
+    .summary {
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+      color: #777;
+    }
+    .bar-chart {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+    .bar-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+    .file-path {
+      font-family: "SFMono-Regular", Consolas, monospace;
+      overflow-wrap: anywhere;
+    }
+    .bar-track {
+      height: 18px;
+      background: rgba(125, 125, 125, 0.2);
+      border-radius: 100px;
+      overflow: hidden;
+      margin-top: 0.3rem;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #0070f3, #00c6ff);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border-bottom: 1px solid rgba(125, 125, 125, 0.2);
+      padding: 0.5rem 0.25rem;
+      text-align: left;
+    }
+    th {
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Project Files by Size</h1>
+  <p class="summary">
+    Root: <strong>/workspace</strong><br />
+    Generated at: 2025-12-05 18:04:59 UTC<br />
+    Files scanned: 5 | Total size: 387.26 KB | Minimum size: 0 bytes<br />
+    Displaying 5 largest files
+  </p>
+  <div class="bar-chart">
+<div class="bar"><div class="bar-meta"><span class="file-path">uv.lock</span><span class="size">330.85 KB</span></div><div class="bar-track"><div class="bar-fill" style="width:100.0000%;"></div></div></div>
+<div class="bar"><div class="bar-meta"><span class="file-path">tool_calls_eval.py</span><span class="size">33.22 KB</span></div><div class="bar-track"><div class="bar-fill" style="width:10.0421%;"></div></div></div>
+<div class="bar"><div class="bar-meta"><span class="file-path">README.md</span><span class="size">14.54 KB</span></div><div class="bar-track"><div class="bar-fill" style="width:4.3933%;"></div></div></div>
+<div class="bar"><div class="bar-meta"><span class="file-path">sort_and_chart.py</span><span class="size">8.33 KB</span></div><div class="bar-track"><div class="bar-fill" style="width:2.5189%;"></div></div></div>
+<div class="bar"><div class="bar-meta"><span class="file-path">pyproject.toml</span><span class="size">327.00 B</span></div><div class="bar-track"><div class="bar-fill" style="width:0.0965%;"></div></div></div>
+</div>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>File</th>
+        <th>Bytes</th>
+        <th>Readable Size</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>uv.lock</td><td>338792</td><td>330.85 KB</td></tr><tr><td>2</td><td>tool_calls_eval.py</td><td>34022</td><td>33.22 KB</td></tr><tr><td>3</td><td>README.md</td><td>14884</td><td>14.54 KB</td></tr><tr><td>4</td><td>sort_and_chart.py</td><td>8534</td><td>8.33 KB</td></tr><tr><td>5</td><td>pyproject.toml</td><td>327</td><td>327.00 B</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
